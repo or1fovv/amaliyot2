@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+ul li img{
+    width: 175px;
+    height: 47px;
+    top: -468px;
+    left: -549px;
+
+    
+}
+.image img{
+    width: 40px;
+    height: 40px;
+    top: 5.17px;
+    left: 5.17px;
+
+}
+.overlay{
+    display: flex;
+    justify-content: space-between;
+}
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+    }
+    .container {
+      max-width: 400px;
+      margin: 50px auto;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+      text-align: center;
+    }
+    .logo {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo img {
+      height: 24px;
+    }
+    .logo .offer {
+      color: #f44336;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    h2 {
+      color: #121264;
+      margin: 30px 0 20px;
+    }
+    .toggle-buttons {
+      display: flex;
+      margin-bottom: 20px;
+    }
+    .toggle-buttons button {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      background: #f0f0f0;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .toggle-buttons button.active {
+      background: #ffffff;
+      font-weight: bold;
+      box-shadow: inset 0 -2px 0 #121264;
+    }
+    input[type="text"], input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    .qr-link {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #444;
+    }
+    #submitBtn {
+      background-color:  orange;
+      border: none;
+      color: white;
+      padding: 12px;
+      width: 100%;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #submitBtn:disabled {
+      background-color: grey;
+      cursor: not-allowed;
+    }
+    .eye-icon {
+        margin-left: 250px;
+        width: 20px;
+        margin-top: -150px;
+
+    }
+
+    .error {
+       display: none;
+       color: red;
+       margin-right: 20px;
+       
+    }
+
+    
